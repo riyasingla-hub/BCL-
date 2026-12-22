@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)"/>
+  <!-- Outer border ring -->
+  <rect x="24" y="24" width="464" height="464" rx="96" fill="none" stroke="#334155" stroke-width="6"/>
+  <!-- Shield emblem -->
+  <path d="M256 70 L390 130 C390 270 256 390 256 420 C256 390 122 270 122 130 Z" fill="#1e293b" stroke="url(#accentGrad)" stroke-width="12" stroke-linejoin="round"/>
+  <!-- Central Tech / 360 ring -->
+  <circle cx="256" cy="230" r="70" fill="none" stroke="url(#blueGrad)" stroke-width="10" stroke-dasharray="16 10"/>
+  <!-- Checkmark -->
+  <path d="M216 230 L242 258 L302 196" fill="none" stroke="#10b981" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Text Label -->
+  <text x="256" y="345" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="900" fill="#f8fafc" text-anchor="middle" letter-spacing="4">BCL 360°</text>
+  <text x="256" y="375" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#94a3b8" text-anchor="middle" letter-spacing="2">HR &amp; COMPLIANCE</text>
+</svg>

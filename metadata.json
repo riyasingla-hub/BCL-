@@ -1,0 +1,6 @@
+{
+  "name": "BCL HR & Compliance 360°",
+  "description": "Enterprise HRMS, Payroll Processing, Statutory Compliance, Multi-Source ERP Integration and Automated Reporting Platform for BCL Secure Premises Pvt. Ltd.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
